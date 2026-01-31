@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 A Special Question For You 💕</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Sparkles -->
+    <div class="sparkles" id="sparkles"></div>
+
+    <!-- Name Verification Modal -->
+    <div class="modal-overlay" id="nameModal">
+        <div class="modal-content">
+            <div class="modal-hearts">💕</div>
+            <h2 class="modal-title">Hey Beautiful! 🌹</h2>
+            <p class="modal-subtitle">This special message is for someone very special...</p>
+            <div class="input-wrapper">
+                <label for="babeNameInput">Your Name:</label>
+                <input type="text" id="babeNameInput" placeholder="Enter your special name..." autocomplete="off">
+                <p class="error-message" id="errorMessage">Oops! That's not the magic name 💔</p>
+            </div>
+            <button class="unlock-btn" id="unlockBtn">
+                <span>Unlock My Heart 💗</span>
+            </button>
+            <div class="hint-text">Only the chosen one can enter... 🔐</div>
+        </div>
+    </div>
+
+    <!-- Main Valentine Content -->
+    <div class="main-content" id="mainContent">
+        <div class="envelope-container" id="envelope">
+            <div class="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <div class="letter">
+                        <p>Click to open...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="valentine-message" id="valentineMessage">
+            <div class="message-card">
+                <div class="ribbon"></div>
+                <div class="name-display">
+                    Dear <span id="displayName">My Love</span> 💝
+                </div>
+                <h1 class="main-title">Will You Be My Valentine?</h1>
+                <div class="love-poem">
+                    <p>In a world full of people,</p>
+                    <p>My heart chose you 💕</p>
+                    <p>Every beat whispers your name,</p>
+                    <p>And I know this feeling is true 🌹</p>
+                </div>
+                <div class="question-section">
+                    <p class="question-text">So tell me, my love...</p>
+                    <div class="buttons-container">
+                        <button class="yes-btn" id="yesBtn">
+                            <span class="btn-text">Yes! 💖</span>
+                            <span class="btn-hearts">💕💕💕</span>
+                        </button>
+                        <button class="no-btn" id="noBtn">No 😢</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Celebration Section -->
+        <div class="celebration" id="celebration">
+            <div class="confetti-container" id="confetti"></div>
+            <div class="celebration-content">
+                <h1 class="celebration-title">Yaaay! 🎉💕</h1>
+                <div class="heart-explosion" id="heartExplosion"></div>
+                <p class="celebration-text">You just made me the happiest person alive!</p>
+                <div class="love-meter">
+                    <div class="meter-fill"></div>
+                    <span>Love Level: ∞</span>
+                </div>
+                <div class="promise-card">
+                    <h3>My Promise To You 💍</h3>
+                    <p>I promise to love you endlessly,</p>
+                    <p>Hold you in every storm,</p>
+                    <p>Make you smile every day,</p>
+                    <p>And keep you forever warm 💗</p>
+                </div>
+                <div class="couple-heart">
+                    <span class="heart-left">💕</span>
+                    <span class="plus">+</span>
+                    <span class="heart-right">💕</span>
+                    <span class="equals">=</span>
+                    <span class="forever">Forever 💝</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
